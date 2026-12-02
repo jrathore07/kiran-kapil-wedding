@@ -494,7 +494,7 @@ export default function App() {
                 <h3 className="venue-title">Maa Kamaleshwari Temple</h3>
 
                 <p className="venue-address">
-                  Kalamai, Tehsil and District Agar Malwa,<br />
+                  Kalmoi, Tehsil and District Agar Malwa,<br />
                   Madhya Pradesh, India
                 </p>
 
